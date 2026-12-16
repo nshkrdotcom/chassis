@@ -6,7 +6,7 @@
   * `core/chassis_projection`
   * `governance/chassis_mezzanine_bridge`
 * Permitted sibling repo bridge work:
-  * `/home/home/p/g/n/mezzanine/bridges/mezzanine_chassis_bridge`
+  * `../mezzanine/bridges/mezzanine_chassis_bridge`
   * Mezzanine root Mix tasks needed for the required E2E command.
 
 ## 2. Test-First Evidence
@@ -116,7 +116,7 @@ governance/chassis_mezzanine_bridge: 6 tests, 0 failures
 
 ## 8. Sibling Repo Bridge Work
 
-* Repo path: `/home/home/p/g/n/mezzanine`
+* Repo path: `../mezzanine`
 * Files changed:
   * `bridges/mezzanine_chassis_bridge/lib/mezzanine/workflow/chassis_workflows.ex`
   * `bridges/mezzanine_chassis_bridge/mix.exs`
@@ -148,7 +148,7 @@ projection=chassis_deployment_projection status=active receipt_ref=receipt:deplo
 
 ## 9. Commits And Push Status
 
-* `/home/home/p/g/n/chassis`: source commit `a053392`, pushed to `origin/main`.
-* `/home/home/p/g/n/mezzanine`: sibling commit `c551de1`, pushed to
+* `../chassis`: source commit `a053392`, pushed to `origin/main`.
+* `../mezzanine`: sibling commit `c551de1`, pushed to
   `origin/main`.
 * Report commit follows this report file.

@@ -69,11 +69,11 @@ Date: 2026-06-03
 - `cd model/chassis_weight_materializer && mix test`: 6 tests, 0 failures.
 - `cd manager/chassis_cli && mix compile --warnings-as-errors`: passed.
 - `cd manager/chassis_cli && mix test test/static_response_path_regression_test.exs`: 16 tests, 0 failures.
-- `cd /home/home/p/g/n/chassis && mix compile --warnings-as-errors`: passed.
-- `cd /home/home/p/g/n/chassis && mix escript.build`: passed and regenerated `./chassis`.
-- `cd /home/home/p/g/n/chassis && ./chassis model.materialize --model model:hf:qwen3-small-fixture --target host:gpu-fixture --verify-sha256 --dry-run --json | jq '.digest_verified'`: returned `true`.
-- `cd /home/home/p/g/n/chassis && ./chassis model.materialize --model model:hf:qwen3-small-fixture --target host:gpu-fixture --verify-sha256 --dry-run --json | jq '.[\"bytes_via_beam_control?\"]'`: returned `false`.
-- `cd /home/home/p/g/n/chassis && mix monorepo.compile --warnings-as-errors`: passed, selected 55 skipped 0 total 55.
+- `cd ../chassis && mix compile --warnings-as-errors`: passed.
+- `cd ../chassis && mix escript.build`: passed and regenerated `./chassis`.
+- `cd ../chassis && ./chassis model.materialize --model model:hf:qwen3-small-fixture --target host:gpu-fixture --verify-sha256 --dry-run --json | jq '.digest_verified'`: returned `true`.
+- `cd ../chassis && ./chassis model.materialize --model model:hf:qwen3-small-fixture --target host:gpu-fixture --verify-sha256 --dry-run --json | jq '.[\"bytes_via_beam_control?\"]'`: returned `false`.
+- `cd ../chassis && mix monorepo.compile --warnings-as-errors`: passed, selected 55 skipped 0 total 55.
 - Required Chassis impact command:
   `mix blitz.workspace.impact test --projects chassis_hf_hub,chassis_weight_materializer`
   failed before execution with Blitz option parsing:

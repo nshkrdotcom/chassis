@@ -8,7 +8,7 @@ Date: 2026-06-03
   `proof/chassis_fixtures`, `proof/chassis_stacklab_bridge`.
 - Chassis source commit:
   `723435d18418235f5481c42dc1050daa3ea8f581`.
-- Sibling repo bridge work: `/home/home/p/g/n/stack_lab`.
+- Sibling repo bridge work: `../stack_lab`.
 
 ## Implemented
 
@@ -69,15 +69,15 @@ All 12 proof names are implemented and passed locally:
 - `mix monorepo.compile --warnings-as-errors`: passed, selected 35 skipped 20
   total 55.
 - `mix monorepo.test`: passed, selected 35 skipped 20 total 55.
-- `cd /home/home/p/g/n/stack_lab/bridges/stacklab_chassis_bridge && mix format --check-formatted`:
+- `cd ../stack_lab/bridges/stacklab_chassis_bridge && mix format --check-formatted`:
   passed.
-- `cd /home/home/p/g/n/stack_lab && mix format --check-formatted`: passed.
-- `cd /home/home/p/g/n/stack_lab/bridges/stacklab_chassis_bridge && mix test`:
+- `cd ../stack_lab && mix format --check-formatted`: passed.
+- `cd ../stack_lab/bridges/stacklab_chassis_bridge && mix test`:
   2 tests, 0 failures.
-- `cd /home/home/p/g/n/stack_lab && mix test test/stack_lab/run_task_test.exs`:
+- `cd ../stack_lab && mix test test/stack_lab/run_task_test.exs`:
   1 test, 0 failures.
-- `cd /home/home/p/g/n/stack_lab && mix test`: 171 tests, 0 failures.
-- `cd /home/home/p/g/n/stack_lab && mix stack_lab.run --tag chassis --json > /tmp/chassis_proof.json`:
+- `cd ../stack_lab && mix test`: 171 tests, 0 failures.
+- `cd ../stack_lab && mix stack_lab.run --tag chassis --json > /tmp/chassis_proof.json`:
   exit 0 after dependency graph was already compiled.
 - `jq -e '.passed == 12 and .failed == 0 and .skipped == 0 and (.proofs | length == 12)' /tmp/chassis_proof.json`:
   exit 0.
@@ -105,7 +105,7 @@ All 12 proof names are implemented and passed locally:
 
 ## Sibling Repo Bridge Work
 
-- Repo path: `/home/home/p/g/n/stack_lab`.
+- Repo path: `../stack_lab`.
 - Commit: `e37b76fb5009dffc24738f9a024fa0c7bd760264`.
 - Files changed:
   - `bridges/stacklab_chassis_bridge/lib/stack_lab/chassis_bridge.ex`

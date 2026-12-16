@@ -6,7 +6,7 @@ Date: 2026-06-03
 
 - Package map scope: integrations, no new Chassis leaf package.
 - Existing Chassis package changed: `governance/chassis_appkit_surface`.
-- Sibling repo bridge work: `/home/home/p/g/n/app_kit/bridges/chassis_bridge`.
+- Sibling repo bridge work: `../app_kit/bridges/chassis_bridge`.
 - Chassis source commit: `893887753e1774db65a9adaacfe10219432b14e4`.
 - AppKit bridge commit: `65615863aba9dbfeebc194d30503f58b40114d7d`.
 
@@ -53,7 +53,7 @@ Date: 2026-06-03
 
 ## Sibling Repo Bridge Work
 
-- Repo path: `/home/home/p/g/n/app_kit`.
+- Repo path: `../app_kit`.
 - Files changed:
   - `bridges/chassis_bridge/lib/app_kit/evolution_surface.ex`
   - `bridges/chassis_bridge/lib/app_kit/evolution_surface/application.ex`
@@ -69,9 +69,9 @@ Date: 2026-06-03
   - `cd bridges/chassis_bridge && mix format --check-formatted`: passed.
   - `cd bridges/chassis_bridge && mix compile --warnings-as-errors`: passed.
   - `cd bridges/chassis_bridge && mix test`: 10 tests, 0 failures.
-  - `cd /home/home/p/g/n/app_kit && mix run -e '<RequestContext smoke>'`:
+  - `cd ../app_kit && mix run -e '<RequestContext smoke>'`:
     returned `{:ok, %AppKit.Core.Evolution.DTO.EvolutionBatchPage{...}}`.
-  - `cd /home/home/p/g/n/app_kit && mix ci`: failed in unrelated
+  - `cd ../app_kit && mix ci`: failed in unrelated
     database-backed workspace packages due Postgres connection pool exhaustion.
 - Commit hash: `65615863aba9dbfeebc194d30503f58b40114d7d`, pushed.
 
@@ -81,9 +81,9 @@ Date: 2026-06-03
 - `cd governance/chassis_appkit_surface && mix compile --warnings-as-errors`:
   passed.
 - `cd governance/chassis_appkit_surface && mix test`: 7 tests, 0 failures.
-- `cd /home/home/p/g/n/chassis && mix monorepo.compile --warnings-as-errors`:
+- `cd ../chassis && mix monorepo.compile --warnings-as-errors`:
   passed, selected 48 skipped 7 total 55.
-- `cd /home/home/p/g/n/chassis && mix blitz.workspace.impact test --projects chassis_appkit_surface`:
+- `cd ../chassis && mix blitz.workspace.impact test --projects chassis_appkit_surface`:
   failed before execution with Blitz option parsing:
   `** (Mix) Invalid options: [{"--projects", nil}]`.
 - Runtime mutation audit:

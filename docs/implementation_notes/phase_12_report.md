@@ -119,5 +119,5 @@ passed: registry.base_protocol_count, registry.modules_load, registry.adapters_e
 
 ## 8. Commits And Push Status
 
-* `~/p/g/n/chassis`: source commit `00bd563`, pushed to `origin/main`.
+* `../chassis`: source commit `00bd563`, pushed to `origin/main`.
 * Report/checklist commits follow after source commit.

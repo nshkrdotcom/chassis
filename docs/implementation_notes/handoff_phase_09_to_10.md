@@ -7,7 +7,7 @@ remains green throughout.
 ## Last completed phase
 
 **Phase 9 — `core/chassis_mesh` + real BEAM TLS mesh.**
-Commit `c216fd8` in `~/p/g/n/chassis`.
+Commit `c216fd8` in `../chassis`.
 
 ## Session totals
 
@@ -31,7 +31,7 @@ selected=18 skipped=37 total=55`.
 
 ## Commit hashes (latest first)
 
-`~/p/g/n/chassis` (pushed):
+`../chassis` (pushed):
 * `c216fd8` Phase 9: chassis_mesh
 * `b0451c6` Handoff 08→09
 * `83fdc65` Phase 8: 6 adapters
@@ -46,7 +46,7 @@ selected=18 skipped=37 total=55`.
 * `be278bd` Phase 1 report; `1012cb0` Phase 1: chassis_contracts
 * 6 Phase 0 commits (recovery)
 
-`~/p/g/j/jido_brainstorm/nshkrdotcom` (pushed): 10 checklist-edit commits,
+`../brainstorms/nshkrdotcom` (pushed): 10 checklist-edit commits,
 one per phase.
 
 ## Known gaps still tracked (unchanged from prior handoff)

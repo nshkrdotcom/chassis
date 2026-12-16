@@ -118,7 +118,7 @@ $ mix test  # workspace root                       6 tests, 0 failures
 
 ## 8. Commits And Push Status
 
-* `~/p/g/n/chassis`: this commit. **Push pending until end of run.**
+* `../chassis`: this commit. **Push pending until end of run.**
 
 ## 9. Handoff
 

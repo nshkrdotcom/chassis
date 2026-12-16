@@ -8,7 +8,7 @@ Date: 2026-06-03
 - Chassis packages changed:
   - `governance/chassis_mezzanine_bridge`
   - `evolution/chassis_evolution_receipts`
-- Sibling repo bridge work: `/home/home/p/g/n/mezzanine`.
+- Sibling repo bridge work: `../mezzanine`.
 - Chassis source commit: `038a446aaad081f86faa42435b7ccb1a2636d02d`, pushed.
 - Mezzanine bridge commit: `9b031fca94bff448a438e768aa70c2e744f1c6df`, pushed.
 
@@ -54,7 +54,7 @@ Date: 2026-06-03
 
 ## Sibling Repo Bridge Work
 
-- Repo path: `/home/home/p/g/n/mezzanine`.
+- Repo path: `../mezzanine`.
 - Files changed:
   - `bridges/mezzanine_chassis_bridge/lib/mezzanine/workflow/chassis_workflows.ex`
   - `bridges/mezzanine_chassis_bridge/test/chassis_workflows_test.exs`
@@ -65,9 +65,9 @@ Date: 2026-06-03
   - `cd bridges/mezzanine_chassis_bridge && mix compile --warnings-as-errors`: passed.
   - `cd bridges/mezzanine_chassis_bridge && mix test`: 8 tests, 0 failures.
   - `cd bridges/mezzanine_chassis_bridge && mix credo --strict`: passed.
-  - `cd /home/home/p/g/n/mezzanine && mix mezzanine.workflow.dispatch chassis_failure_batch --tenant tenant:dev --installation installation:dev --evidence ev:smoke:1 --summary smoke`: passed.
-  - `cd /home/home/p/g/n/mezzanine && mix mezzanine.read.get chassis_evolution --last 1`: passed.
-  - `cd /home/home/p/g/n/mezzanine && mix ci`: after fixing Credo issues, visible stages passed through deps, format, compile, tests, strict Credo, Dialyzer, and docs; after docs the BEAM process remained idle with no child process or output for multiple polling intervals and was terminated with SIGTERM. The session reported exit code 0 with a SIGTERM notice, but no natural command completion line was observed.
+  - `cd ../mezzanine && mix mezzanine.workflow.dispatch chassis_failure_batch --tenant tenant:dev --installation installation:dev --evidence ev:smoke:1 --summary smoke`: passed.
+  - `cd ../mezzanine && mix mezzanine.read.get chassis_evolution --last 1`: passed.
+  - `cd ../mezzanine && mix ci`: after fixing Credo issues, visible stages passed through deps, format, compile, tests, strict Credo, Dialyzer, and docs; after docs the BEAM process remained idle with no child process or output for multiple polling intervals and was terminated with SIGTERM. The session reported exit code 0 with a SIGTERM notice, but no natural command completion line was observed.
 - Commit hash: `9b031fca94bff448a438e768aa70c2e744f1c6df`, pushed.
 
 ## Verification
@@ -78,7 +78,7 @@ Date: 2026-06-03
 - `cd evolution/chassis_evolution_receipts && mix format`: passed.
 - `cd evolution/chassis_evolution_receipts && mix compile --warnings-as-errors`: passed.
 - `cd evolution/chassis_evolution_receipts && mix test`: 8 tests, 0 failures.
-- `cd /home/home/p/g/n/chassis && mix monorepo.compile --warnings-as-errors`: passed, selected 48 skipped 7 total 55.
+- `cd ../chassis && mix monorepo.compile --warnings-as-errors`: passed, selected 48 skipped 7 total 55.
 - Required Chassis impact command:
   `mix blitz.workspace.impact test --projects chassis_mezzanine_bridge,chassis_evolution_receipts`
   failed before execution with Blitz option parsing:

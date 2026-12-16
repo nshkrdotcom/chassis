@@ -7,11 +7,11 @@ foundational packages (`chassis_contracts`, `chassis_receipts`,
 
 ## Last completed phase
 
-**Phase 3 — `chassis_inventory`.** Commit `159ab6e` in `~/p/g/n/chassis`.
+**Phase 3 — `chassis_inventory`.** Commit `159ab6e` in `../chassis`.
 
 ## Commit hashes per repo
 
-* `~/p/g/n/chassis` (pushed to `origin/main` at `n:nshkrdotcom/chassis.git`):
+* `../chassis` (pushed to `origin/main` at `n:nshkrdotcom/chassis.git`):
   * `4e36654` — Phase 0 step A: quarantine bulk generator
   * `497fbcd` — Phase 0 step A.2: delete bulk generator
   * `cdae64a` — Phase 0 step B: recovery baseline classification table
@@ -22,7 +22,7 @@ foundational packages (`chassis_contracts`, `chassis_receipts`,
   * `be278bd` — Phase 1 report
   * `80f0b71` — Phase 2: chassis_receipts hardened
   * `159ab6e` — Phase 3: chassis_inventory hardened
-* `~/p/g/j/jido_brainstorm/nshkrdotcom` (pushed to `origin/main` at `n:nshkrdotcom/brainstorms`):
+* `../brainstorms/nshkrdotcom` (pushed to `origin/main` at `n:nshkrdotcom/brainstorms`):
   * `c43d43b` — Phase 0 checkbox edits
   * `2b1519a` — Phase 1 checkbox edits
   * `19835a3` — Phase 2 checkbox edits
@@ -117,7 +117,7 @@ and `NodeRegistry` ETS lifecycle tracking. Then implement.
 When done, add a phase 4 report under
 `docs/implementation_notes/phase_04_report.md` using the template in 0541 §8
 and mark Phase 4 boxes progressively in
-`/home/home/p/g/j/jido_brainstorm/nshkrdotcom/docs/20260529/chassis_impl/0503_implementation_checklist.md`.
+`../brainstorms/nshkrdotcom/docs/20260529/chassis_impl/0503_implementation_checklist.md`.
 
 ## Permitted packages cheat-sheet for the next 5 phases (from 0537 §3)
 

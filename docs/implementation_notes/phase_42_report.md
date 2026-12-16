@@ -67,48 +67,48 @@ Date: 2026-06-03
 
 ## Verification
 
-- `cd /home/home/p/g/n/chassis && mix docs`: passed.
-- `cd /home/home/p/g/n/chassis && mix format --check-formatted`: failed because
+- `cd ../chassis && mix docs`: passed.
+- `cd ../chassis && mix format --check-formatted`: failed because
   the root formatter scans package-local `deps/` trees and pre-existing
   unformatted source/test files across earlier packages.
-- `cd /home/home/p/g/n/app_kit && mix docs`: passed.
-- `cd /home/home/p/g/n/app_kit && mix format --check-formatted`: passed.
-- `cd /home/home/p/g/n/extravaganza && mix docs`: passed with hidden-module
+- `cd ../app_kit && mix docs`: passed.
+- `cd ../app_kit && mix format --check-formatted`: passed.
+- `cd ../extravaganza && mix docs`: passed with hidden-module
   README warnings for `Extravaganza.BootstrapWorker`.
-- `cd /home/home/p/g/n/extravaganza && mix format --check-formatted`: passed.
-- `cd /home/home/p/g/n/mezzanine && mix docs`: passed.
-- `cd /home/home/p/g/n/mezzanine && mix format --check-formatted`: passed.
-- `cd /home/home/p/g/n/outer_brain && mix docs`: passed.
-- `cd /home/home/p/g/n/outer_brain && mix format --check-formatted`: passed.
-- `cd /home/home/p/g/n/citadel && mix docs`: passed.
-- `cd /home/home/p/g/n/citadel && mix format --check-formatted`: passed.
-- `cd /home/home/p/g/n/jido_integration && mix docs`: passed.
-- `cd /home/home/p/g/n/jido_integration && mix format --check-formatted`: passed.
-- `cd /home/home/p/g/n/execution_plane && mix docs`: passed.
-- `cd /home/home/p/g/n/execution_plane && mix format --check-formatted`: passed.
-- `cd /home/home/p/g/n/ground_plane && mix docs`: passed.
-- `cd /home/home/p/g/n/ground_plane && mix format --check-formatted`: passed.
-- `cd /home/home/p/g/n/stack_lab && mix docs`: passed.
-- `cd /home/home/p/g/n/stack_lab && mix format --check-formatted`: passed.
-- `cd /home/home/p/g/n/AITrace && mix docs`: passed.
-- `cd /home/home/p/g/n/AITrace && mix format --check-formatted`: passed.
-- `cd /home/home/p/g/n/stack_coder && mix docs`: failed because the repo has
+- `cd ../extravaganza && mix format --check-formatted`: passed.
+- `cd ../mezzanine && mix docs`: passed.
+- `cd ../mezzanine && mix format --check-formatted`: passed.
+- `cd ../outer_brain && mix docs`: passed.
+- `cd ../outer_brain && mix format --check-formatted`: passed.
+- `cd ../citadel && mix docs`: passed.
+- `cd ../citadel && mix format --check-formatted`: passed.
+- `cd ../jido_integration && mix docs`: passed.
+- `cd ../jido_integration && mix format --check-formatted`: passed.
+- `cd ../execution_plane && mix docs`: passed.
+- `cd ../execution_plane && mix format --check-formatted`: passed.
+- `cd ../ground_plane && mix docs`: passed.
+- `cd ../ground_plane && mix format --check-formatted`: passed.
+- `cd ../stack_lab && mix docs`: passed.
+- `cd ../stack_lab && mix format --check-formatted`: passed.
+- `cd ../AITrace && mix docs`: passed.
+- `cd ../AITrace && mix format --check-formatted`: passed.
+- `cd ../stack_coder && mix docs`: failed because the repo has
   no `docs` Mix task.
-- `cd /home/home/p/g/n/stack_coder && mix format --check-formatted`: failed
+- `cd ../stack_coder && mix format --check-formatted`: failed
   because the repo has no `.formatter.exs` inputs/subdirectories configuration.
-- `cd /home/home/p/g/n/chassis && mix chassis.evolution.proof --app extravaganza --profile profile:ternary-split-3 --env prod --fixture fixture:source_level_repair_001 --require-trial --require-citadel-consent --require-health-gated-swap --require-rollback-proof`:
+- `cd ../chassis && mix chassis.evolution.proof --app extravaganza --profile profile:ternary-split-3 --env prod --fixture fixture:source_level_repair_001 --require-trial --require-citadel-consent --require-health-gated-swap --require-rollback-proof`:
   passed with `chassis_evolution: PASS 12/12`.
-- `cd /home/home/p/g/n/chassis && mix chassis.model.materialize --runtime runtime:crucible_bumblebee:cuda-small --model model:hf:qwen3-small-fixture --target host:gpu-fixture --verify-sha256 --dry-run`:
+- `cd ../chassis && mix chassis.model.materialize --runtime runtime:crucible_bumblebee:cuda-small --model model:hf:qwen3-small-fixture --target host:gpu-fixture --verify-sha256 --dry-run`:
   passed with `digest_verified: true`, `bytes_via_beam_control?: false`, and
   `control_channel_bytes: 0`.
-- `cd /home/home/p/g/n/chassis && mix chassis.stack.deploy extravaganza --profile profile:ternary-split-3 --env prod`:
+- `cd ../chassis && mix chassis.stack.deploy extravaganza --profile profile:ternary-split-3 --env prod`:
   failed with the root CLI router `not_implemented` payload for
   `Chassis.CLI.Command.Stack.Deploy`.
-- `cd /home/home/p/g/n/stack_lab && mix stack_lab.run --tag chassis_evolution | grep PASS`:
+- `cd ../stack_lab && mix stack_lab.run --tag chassis_evolution | grep PASS`:
   passed with 21 PASS lines.
-- `cd /home/home/p/g/n/stack_lab && mix stack_lab.run --tag chassis_model_asset | grep PASS`:
+- `cd ../stack_lab && mix stack_lab.run --tag chassis_model_asset | grep PASS`:
   passed with 12 PASS lines.
-- `cd /home/home/p/g/n/chassis && mix ci`: failed at the workspace format stage
+- `cd ../chassis && mix ci`: failed at the workspace format stage
   on pre-existing unformatted Chassis source/test files and vendored dependency
   trees.
 

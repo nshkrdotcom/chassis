@@ -39,8 +39,8 @@ Date: 2026-06-03
   `grep -q "StackLab Checks" guides/operations.md`,
   `grep -q "Required Gates" guides/evolution.md`, and
   `grep -q "Weight Materialization" guides/model_assets.md`: passed.
-- `cd /home/home/p/g/n/chassis && mix docs`: passed.
-- `cd /home/home/p/g/n/chassis && mix monorepo.compile --warnings-as-errors`:
+- `cd ../chassis && mix docs`: passed.
+- `cd ../chassis && mix monorepo.compile --warnings-as-errors`:
   passed, selected 1 skipped 54 total 55.
 
 ## Failed / Deferred Checks

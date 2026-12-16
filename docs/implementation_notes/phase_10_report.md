@@ -159,6 +159,6 @@ Blitz impact summary: selected=22 skipped=33 total=55
 
 ## 8. Commits And Push Status
 
-* `~/p/g/n/chassis`: this commit. Push pending until end of phase.
-* `~/p/g/j/jido_brainstorm/nshkrdotcom`: checklist commit follows after
+* `../chassis`: this commit. Push pending until end of phase.
+* `../brainstorms/nshkrdotcom`: checklist commit follows after
   this source commit.

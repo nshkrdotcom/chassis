@@ -110,7 +110,7 @@ manager/chassis_cli.
 
 ## 8. Sibling Repo Bridge Work
 
-* Repo path: `/home/home/p/g/n/citadel`
+* Repo path: `../citadel`
 * Files changed: none.
 * Tests run in sibling repo: none.
 * Commit hash or not-committed reason: not committed; no sibling source changes
@@ -118,5 +118,5 @@ manager/chassis_cli.
 
 ## 9. Commits And Push Status
 
-* `~/p/g/n/chassis`: source commit `f54da30`, pushed to `origin/main`.
+* `../chassis`: source commit `f54da30`, pushed to `origin/main`.
 * Report commit follows this report file.

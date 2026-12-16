@@ -117,5 +117,5 @@ command module gated for a later phase.
 
 ## 9. Commits And Push Status
 
-* `~/p/g/n/chassis`: source commit `754df7b`, pushed to `origin/main`.
+* `../chassis`: source commit `754df7b`, pushed to `origin/main`.
 * Report commit follows this report file.

@@ -6,11 +6,11 @@ seven foundational packages hardened.
 
 ## Last completed phase
 
-**Phase 6 — `chassis_environments`.** Commit `e9de06f` in `~/p/g/n/chassis`.
+**Phase 6 — `chassis_environments`.** Commit `e9de06f` in `../chassis`.
 
 ## Commit hashes per repo
 
-* `~/p/g/n/chassis` (pushed to `origin/main`):
+* `../chassis` (pushed to `origin/main`):
   * Phase 0 (5 commits): `4e36654`, `497fbcd`, `cdae64a`, `a618f3e`,
     `22d751e`, `1afacc6` (closing)
   * Phase 1: `1012cb0` impl + `be278bd` report
@@ -19,7 +19,7 @@ seven foundational packages hardened.
   * Phase 4: `fcd68cd` impl + report
   * Phase 5: `bd2bf77` impl + report
   * Phase 6: `e9de06f` impl + report
-* `~/p/g/j/jido_brainstorm/nshkrdotcom` (pushed):
+* `../brainstorms/nshkrdotcom` (pushed):
   * `c43d43b`, `2b1519a`, `19835a3`, `d85a670`, `9dd7558`, `830570c`, `c4c30e9`
 
 ## Tests run and results

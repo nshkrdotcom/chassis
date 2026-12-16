@@ -5,7 +5,7 @@ Date: 2026-06-03
 ## Scope
 
 - Package map scope: `proof/chassis_evolution_conformance`.
-- Required sibling bridge scope: `/home/home/p/g/n/stack_lab/bridges/stacklab_chassis_bridge`.
+- Required sibling bridge scope: `../stack_lab/bridges/stacklab_chassis_bridge`.
 - Additional CLI integration touched:
   - `lib/chassis/cli.ex`
   - `lib/chassis/cli/evolution_commands.ex`
@@ -76,7 +76,7 @@ Date: 2026-06-03
 
 ## Sibling Repo Bridge Work
 
-- Repo path: `/home/home/p/g/n/stack_lab`.
+- Repo path: `../stack_lab`.
 - Files changed:
   - `bridges/stacklab_chassis_bridge/lib/stack_lab/chassis_bridge.ex`
   - `bridges/stacklab_chassis_bridge/mix.exs`
@@ -87,8 +87,8 @@ Date: 2026-06-03
   - `cd bridges/stacklab_chassis_bridge && mix format`: passed.
   - `cd bridges/stacklab_chassis_bridge && mix compile --warnings-as-errors`: passed.
   - `cd bridges/stacklab_chassis_bridge && mix test`: 3 tests, 0 failures.
-  - `cd /home/home/p/g/n/stack_lab && mix test test/stack_lab/run_task_test.exs`: 2 tests, 0 failures.
-  - `cd /home/home/p/g/n/stack_lab && mix stack_lab.run --tag chassis_evolution | grep PASS`: passed, 21 PASS lines.
+  - `cd ../stack_lab && mix test test/stack_lab/run_task_test.exs`: 2 tests, 0 failures.
+  - `cd ../stack_lab && mix stack_lab.run --tag chassis_evolution | grep PASS`: passed, 21 PASS lines.
 - Commit hash: `cfaa54bc4ef7267b268731d6d491430406ce596e`, pushed.
 
 ## Verification
@@ -97,10 +97,10 @@ Date: 2026-06-03
 - `cd proof/chassis_evolution_conformance && mix compile --warnings-as-errors`: passed.
 - `cd proof/chassis_evolution_conformance && mix test`: 6 tests, 0 failures.
 - `cd manager/chassis_cli && mix test test/static_response_path_regression_test.exs`: 14 tests, 0 failures.
-- `cd /home/home/p/g/n/chassis && MIX_ENV=test mix chassis.evolution.fixture --scenario source_level_patch_success --json | jq '.final_state'`: returned `"committed"`.
-- `cd /home/home/p/g/n/chassis && MIX_ENV=test mix chassis.evolution.proof --app extravaganza --profile profile:ternary-split-3 --env prod --fixture fixture:source_level_repair_001 --require-trial --require-citadel-consent --require-health-gated-swap --require-rollback-proof --json | jq '.passed'`: returned `12`.
+- `cd ../chassis && MIX_ENV=test mix chassis.evolution.fixture --scenario source_level_patch_success --json | jq '.final_state'`: returned `"committed"`.
+- `cd ../chassis && MIX_ENV=test mix chassis.evolution.proof --app extravaganza --profile profile:ternary-split-3 --env prod --fixture fixture:source_level_repair_001 --require-trial --require-citadel-consent --require-health-gated-swap --require-rollback-proof --json | jq '.passed'`: returned `12`.
 - Receipt redaction grep audit for `receipt_redaction_check`: `grep -rEi 'BEGIN PRIVATE KEY|password|api_key'` returned exit code 1.
-- `cd /home/home/p/g/n/chassis && mix monorepo.compile --warnings-as-errors`: passed after removing duplicate root Mix task shims.
+- `cd ../chassis && mix monorepo.compile --warnings-as-errors`: passed after removing duplicate root Mix task shims.
 - Required Chassis impact command:
   `mix blitz.workspace.impact test --projects chassis_evolution_conformance,chassis_cli`
   failed before execution with Blitz option parsing:

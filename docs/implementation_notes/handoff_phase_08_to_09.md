@@ -7,7 +7,7 @@ invariants remain green throughout.
 ## Last completed phase
 
 **Phase 8 — Infrastructure Adapters (6 packages).** Commit `83fdc65` in
-`~/p/g/n/chassis`.
+`../chassis`.
 
 ## Session totals
 
@@ -30,7 +30,7 @@ selected=17 skipped=38 total=55` (every selected package green).
 
 ## Commit hashes per repo (latest 12)
 
-`~/p/g/n/chassis` (pushed):
+`../chassis` (pushed):
 * `83fdc65` Phase 8: 6 infra adapters
 * `6b229da` Phase 7: bootstrap+doctor+installer
 * `3a0187d` Handoff phase 06→07
@@ -44,7 +44,7 @@ selected=17 skipped=38 total=55` (every selected package green).
 * `1012cb0` Phase 1: chassis_contracts
 * Plus 6 Phase 0 commits
 
-`~/p/g/j/jido_brainstorm/nshkrdotcom` (pushed) — 9 commits, one per phase.
+`../brainstorms/nshkrdotcom` (pushed) — 9 commits, one per phase.
 
 ## Known gaps still tracked
 

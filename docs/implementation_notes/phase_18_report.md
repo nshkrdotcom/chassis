@@ -7,8 +7,8 @@ surfaces with no new Chassis leaf package.
 
 Sibling repos changed:
 
-* `/home/home/p/g/n/extravaganza`
-* `/home/home/p/g/n/stack_coder`
+* `../extravaganza`
+* `../stack_coder`
 
 Chassis source files were not changed in this phase. Chassis received this
 phase report only.
@@ -113,7 +113,7 @@ Chassis:
 
 Extravaganza:
 
-* Path: `/home/home/p/g/n/extravaganza`
+* Path: `../extravaganza`
 * Commit: `c9b1f06a124b816481ebfb15142671c0b2010056`
 * Pushed: yes
 * Files changed: application wiring, Chassis registration, product bootstrap,
@@ -122,7 +122,7 @@ Extravaganza:
 
 StackCoder:
 
-* Path: `/home/home/p/g/n/stack_coder`
+* Path: `../stack_coder`
 * Commit: `0db1d041a0b528301757a37dc34afce39d5ed565`
 * Pushed: yes
 * Files changed: application wiring, Chassis integration modules, CLI,
@@ -130,6 +130,6 @@ StackCoder:
 
 Chassis:
 
-* Path: `/home/home/p/g/n/chassis`
+* Path: `../chassis`
 * Source commit before report: `e4375294db8d0e92b6a41018718f1fee6b9588be`
 * Report commit: pending at report creation time.

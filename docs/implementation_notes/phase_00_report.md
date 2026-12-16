@@ -3,7 +3,7 @@
 ## 1. Scope
 
 * Permitted packages (per
-  [`0537`](../../../../../home/home/p/g/j/jido_brainstorm/nshkrdotcom/docs/20260529/chassis_impl/0537_chassis_full_ecosystem_package_map.md) §3 / 0541 §3):
+  [`0537`](../../../../..../brainstorms/nshkrdotcom/docs/20260529/chassis_impl/0537_chassis_full_ecosystem_package_map.md) §3 / 0541 §3):
   workspace recovery; specifically `manager/chassis_cli`, the workspace root
   app (`./`), and the build-support and docs trees. No new leaf packages
   activated.
@@ -35,17 +35,17 @@
 ## 3. Checklist Items Completed
 
 Phase 0 items in
-[`0503_implementation_checklist.md`](../../../../../home/home/p/g/j/jido_brainstorm/nshkrdotcom/docs/20260529/chassis_impl/0503_implementation_checklist.md)
+[`0503_implementation_checklist.md`](../../../../..../brainstorms/nshkrdotcom/docs/20260529/chassis_impl/0503_implementation_checklist.md)
 (line-by-line, progressive edits, per
-[`0499`](../../../../../home/home/p/g/j/jido_brainstorm/nshkrdotcom/docs/20260529/chassis_impl/0499_execution_integrity_contract.md) §6):
+[`0499`](../../../../..../brainstorms/nshkrdotcom/docs/20260529/chassis_impl/0499_execution_integrity_contract.md) §6):
 
 - [x] Start-of-Phase Spine Audit (read 0499, 0541, 0540, 0537, 0503, 0500, 0502 — confirmed canonical 54-package set)
 - [x] Progressive Checking (this report records each item as it was implemented; no bulk sweep)
 - [x] Checklist Reset Scope Rule (zero `* [x]` implementation items existed on the canonical checklist; nothing required unchecking; documented in `recovery_baseline.md` §3.5)
-- [x] Read every file in `~/p/g/j/jido_brainstorm/nshkrdotcom/docs/20260529/chassis_impl/` (the canonical directory per 0541 §1 row 3; the stale `20260527` path was not used)
-- [x] Confirm `~/p/g/n/chassis/` git status is clean (`git status --short` returned empty at preflight)
+- [x] Read every file in `../brainstorms/nshkrdotcom/docs/20260529/chassis_impl/` (the canonical directory per 0541 §1 row 3; the stale `20260527` path was not used)
+- [x] Confirm `../chassis/` git status is clean (`git status --short` returned empty at preflight)
 - [x] Create the Phase 0 Recovery Inventory Table — `docs/implementation_notes/recovery_baseline.md` 162 lines, commit `cdae64a`
-- [x] Delete `~/p/g/n/chassis/build_support/full_buildout_generator.exs` via the two-commit `git mv`+`git rm` sequence — commits `4e36654` and `497fbcd`
+- [x] Delete `../chassis/build_support/full_buildout_generator.exs` via the two-commit `git mv`+`git rm` sequence — commits `4e36654` and `497fbcd`
 - [x] Classify every `*/lib/chassis/package/chassis_*.ex` marker file as `generated_skeleton` (per 0541 §2 item 1) and every `*/test/package_smoke_test.exs` as `non_behavioral_test` — recorded in `recovery_baseline.md` §7 and §8; deletion deferred to each package's activating phase per 0541 §2 item 2
 - [x] Replace `manager/chassis_cli/lib/chassis/cli.ex` with a strict not-implemented dispatcher and add `manager/chassis_cli/test/static_response_path_regression_test.exs` — commit `a618f3e`; the test is the permanent invariant required by 0541 §3.3 and §6 invariant I2
 - [x] Execute the remediation plan in 0540 to purge bulk-generated skeleton packages, static CLI routing modules, and non-behavioral tests — additional workspace-root cleanup committed as `22d751e` (deleted duplicate static `lib/chassis/cli.ex`, `lib/chassis/root_facades.ex`, and `test/chassis_full_buildout_test.exs`)
@@ -115,7 +115,7 @@ proof/chassis_fixtures/lib/chassis/fixtures.ex:9 -> allowed_production_use (name
 All `suspicious_requires_review` items are tracked in
 `recovery_baseline.md` §9 "Pending Review" and will be hardened in their
 activating phase, per the No Voluntary Stopping rule in
-[`0499`](../../../../../home/home/p/g/j/jido_brainstorm/nshkrdotcom/docs/20260529/chassis_impl/0499_execution_integrity_contract.md) §1.4.
+[`0499`](../../../../..../brainstorms/nshkrdotcom/docs/20260529/chassis_impl/0499_execution_integrity_contract.md) §1.4.
 
 ## 6. Cross-Phase Invariants (per 0541 §6)
 
@@ -133,7 +133,7 @@ activating phase, per the No Voluntary Stopping rule in
   `dependency_sources.exs`).
 * I5 — Honest checkbox edits: PASS — the canonical
   `0503_implementation_checklist.md` is in another repo
-  (`~/p/g/j/jido_brainstorm/nshkrdotcom/docs/20260529/chassis_impl/`). Phase 0
+  (`../brainstorms/nshkrdotcom/docs/20260529/chassis_impl/`). Phase 0
   required zero edits there because no implementation items had been bulk-checked
   (only Rule 2's prose contains `* [x]` text). This report's "Checklist Items
   Completed" section serves as the auditable progressive record.
@@ -174,7 +174,7 @@ per the schedule in `recovery_baseline.md` §7-§8.
 
 ## 8. Commits And Push Status
 
-* `~/p/g/n/chassis`:
+* `../chassis`:
   * `4e36654` Phase 0 step A — quarantine bulk package generator
   * `497fbcd` Phase 0 step A.2 — delete bulk package generator
   * `cdae64a` Phase 0 step B — recovery baseline classification table

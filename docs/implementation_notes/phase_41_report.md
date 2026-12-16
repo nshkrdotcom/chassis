@@ -6,7 +6,7 @@ Date: 2026-06-03
 
 - Package map scope: `proof/chassis_model_asset_conformance`.
 - Sibling bridge scope:
-  `/home/home/p/g/n/stack_lab/bridges/stacklab_chassis_bridge`.
+  `../stack_lab/bridges/stacklab_chassis_bridge`.
 - Additional CLI integration touched:
   - `lib/chassis/cli/model_commands.ex`
   - `lib/chassis/mix_tasks.ex`
@@ -64,33 +64,33 @@ Date: 2026-06-03
 ## Verification
 
 - `cd proof/chassis_model_asset_conformance && mix deps.get`: passed.
-- `cd /home/home/p/g/n/chassis && mix format ...`: passed for touched Chassis
+- `cd ../chassis && mix format ...`: passed for touched Chassis
   Phase 41 files.
 - `cd proof/chassis_model_asset_conformance && mix test`: 6 tests, 0 failures.
 - `cd manager/chassis_cli && mix deps.get`: passed.
 - `cd manager/chassis_cli && mix test test/static_response_path_regression_test.exs`:
   19 tests, 0 failures.
-- `cd /home/home/p/g/n/chassis && MIX_ENV=test mix compile`: passed.
-- `cd /home/home/p/g/n/chassis && MIX_ENV=test mix chassis.model.fixture --scenario hf_weight_materialization --json | jq '.digest_verified'`:
+- `cd ../chassis && MIX_ENV=test mix compile`: passed.
+- `cd ../chassis && MIX_ENV=test mix chassis.model.fixture --scenario hf_weight_materialization --json | jq '.digest_verified'`:
   returned `true`.
 - First attempt of the same root smoke before `MIX_ENV=test mix compile` failed
   because dependency compile messages reached stdout before JSON and `jq`
   closed the pipe; after compiling test deps, the required smoke passed.
-- `cd /home/home/p/g/n/stack_lab/bridges/stacklab_chassis_bridge && mix deps.get`:
+- `cd ../stack_lab/bridges/stacklab_chassis_bridge && mix deps.get`:
   passed with a Hex cache ETS warning.
-- `cd /home/home/p/g/n/stack_lab && mix format ...`: passed for touched
+- `cd ../stack_lab && mix format ...`: passed for touched
   StackLab Phase 41 files.
-- `cd /home/home/p/g/n/stack_lab/bridges/stacklab_chassis_bridge && mix test`:
+- `cd ../stack_lab/bridges/stacklab_chassis_bridge && mix test`:
   4 tests, 0 failures.
-- `cd /home/home/p/g/n/stack_lab && mix test test/stack_lab/run_task_test.exs`:
+- `cd ../stack_lab && mix test test/stack_lab/run_task_test.exs`:
   3 tests, 0 failures.
-- `cd /home/home/p/g/n/stack_lab && mix stack_lab.run --tag chassis_model_asset | grep PASS`:
+- `cd ../stack_lab && mix stack_lab.run --tag chassis_model_asset | grep PASS`:
   returned PASS lines for all 12 model asset proofs.
-- `cd /home/home/p/g/n/chassis && mix monorepo.compile --warnings-as-errors`:
+- `cd ../chassis && mix monorepo.compile --warnings-as-errors`:
   passed, selected 55 skipped 0 total 55.
-- `cd /home/home/p/g/n/chassis && mix escript.build`: passed and regenerated
+- `cd ../chassis && mix escript.build`: passed and regenerated
   `./chassis`.
-- `cd /home/home/p/g/n/chassis && ./chassis model.fixture --scenario hf_weight_materialization --json`:
+- `cd ../chassis && ./chassis model.fixture --scenario hf_weight_materialization --json`:
   returned a live conformance payload with `"digest_verified": true`,
   `"bytes_via_beam_control?": false`, and `"control_channel_bytes": 0`.
 - Required Chassis impact command:
@@ -100,7 +100,7 @@ Date: 2026-06-03
 
 ## Sibling Repo Bridge Work
 
-- Repo path: `/home/home/p/g/n/stack_lab`.
+- Repo path: `../stack_lab`.
 - Files changed:
   - `bridges/stacklab_chassis_bridge/mix.exs`
   - `bridges/stacklab_chassis_bridge/lib/stack_lab/chassis_bridge.ex`

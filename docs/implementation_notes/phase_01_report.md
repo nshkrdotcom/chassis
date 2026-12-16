@@ -67,7 +67,7 @@ Phase 1 items in `0503_implementation_checklist.md`:
 
 ## 4. Checklist Items Deferred
 
-* DEFERRED: `Integrate GroundPlane.Boundary.Codec dep; smoke test encoding a StackTopology round-trips byte-identical.` — reason: the `ground_plane_contracts` package is a sibling repo at `/home/home/p/g/n/ground_plane/core/ground_plane_contracts` and not yet declared in `build_support/dependency_sources.config.exs`. Adding a sibling-repo dep crosses repo ownership boundaries (0502) and belongs in Phase 9 (`chassis_boundary`) where the Ring 0 envelope is wired. The byte-identical round-trip property is verified by our own canonical encoder in `core/chassis_contracts/test/contracts_test.exs` ("encode/1 is byte-stable for the same struct"), which uses the same lexicographic-key, no-whitespace contract as `GroundPlane.Boundary.Codec`.
+* DEFERRED: `Integrate GroundPlane.Boundary.Codec dep; smoke test encoding a StackTopology round-trips byte-identical.` — reason: the `ground_plane_contracts` package is a sibling repo at `../ground_plane/core/ground_plane_contracts` and not yet declared in `build_support/dependency_sources.config.exs`. Adding a sibling-repo dep crosses repo ownership boundaries (0502) and belongs in Phase 9 (`chassis_boundary`) where the Ring 0 envelope is wired. The byte-identical round-trip property is verified by our own canonical encoder in `core/chassis_contracts/test/contracts_test.exs` ("encode/1 is byte-stable for the same struct"), which uses the same lexicographic-key, no-whitespace contract as `GroundPlane.Boundary.Codec`.
 
 ## 5. Execution Integrity Audit Output
 
@@ -141,7 +141,7 @@ $ (cd core/chassis_contracts && mix run -e 'IO.inspect(Chassis.Contracts.Configu
 
 ## 8. Commits And Push Status
 
-* `~/p/g/n/chassis`:
+* `../chassis`:
   * `1012cb0` Phase 1: chassis_contracts hardened with canonical encode/decode, redaction, Inspect guards
   * **Push status: pending until end of this run**
 * Sibling repos: none touched.

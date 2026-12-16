@@ -57,11 +57,11 @@ Date: 2026-06-03
 - `cd model/chassis_tensor_reload && mix test`: 5 tests, 0 failures.
 - `cd manager/chassis_cli && mix compile --warnings-as-errors`: passed.
 - `cd manager/chassis_cli && mix test test/static_response_path_regression_test.exs`: 18 tests, 0 failures.
-- `cd /home/home/p/g/n/chassis && mix compile --warnings-as-errors`: passed.
-- `cd /home/home/p/g/n/chassis && mix escript.build`: passed and regenerated `./chassis`.
-- `cd /home/home/p/g/n/chassis && ./chassis tensor.reload --runtime runtime:crucible_bumblebee:cuda-small --patch patch:fixture:lora_001 --json | jq '.strategy_applied'`: returned `"hot_reload"`.
-- `cd /home/home/p/g/n/chassis && ./chassis tensor.rollback --runtime runtime:crucible_bumblebee:cuda-small --patch patch:fixture:lora_001 --json | jq '.restored_patch_digest'`: returned `"sha256:rollback:lora_001"`.
-- `cd /home/home/p/g/n/chassis && mix monorepo.compile --warnings-as-errors`: passed, selected 55 skipped 0 total 55.
+- `cd ../chassis && mix compile --warnings-as-errors`: passed.
+- `cd ../chassis && mix escript.build`: passed and regenerated `./chassis`.
+- `cd ../chassis && ./chassis tensor.reload --runtime runtime:crucible_bumblebee:cuda-small --patch patch:fixture:lora_001 --json | jq '.strategy_applied'`: returned `"hot_reload"`.
+- `cd ../chassis && ./chassis tensor.rollback --runtime runtime:crucible_bumblebee:cuda-small --patch patch:fixture:lora_001 --json | jq '.restored_patch_digest'`: returned `"sha256:rollback:lora_001"`.
+- `cd ../chassis && mix monorepo.compile --warnings-as-errors`: passed, selected 55 skipped 0 total 55.
 - Required Chassis impact command:
   `mix blitz.workspace.impact test --projects chassis_tensor_reload`
   failed before execution with Blitz option parsing:

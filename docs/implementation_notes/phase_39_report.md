@@ -52,11 +52,11 @@ Date: 2026-06-03
 - `cd model/chassis_model_cache && mix test`: 6 tests, 0 failures.
 - `cd manager/chassis_cli && mix compile --warnings-as-errors`: passed.
 - `cd manager/chassis_cli && mix test test/static_response_path_regression_test.exs`: 17 tests, 0 failures.
-- `cd /home/home/p/g/n/chassis && mix compile --warnings-as-errors`: passed.
-- `cd /home/home/p/g/n/chassis && mix escript.build`: passed and regenerated `./chassis`.
-- `cd /home/home/p/g/n/chassis && ./chassis model.cache.list --host host:gpu-fixture --json | jq '.entries | length'`: returned `0`.
-- `cd /home/home/p/g/n/chassis && ./chassis model.cache.list --host host:gpu-fixture --json | jq '.mode'`: returned `"0750"`.
-- `cd /home/home/p/g/n/chassis && mix monorepo.compile --warnings-as-errors`: passed, selected 55 skipped 0 total 55.
+- `cd ../chassis && mix compile --warnings-as-errors`: passed.
+- `cd ../chassis && mix escript.build`: passed and regenerated `./chassis`.
+- `cd ../chassis && ./chassis model.cache.list --host host:gpu-fixture --json | jq '.entries | length'`: returned `0`.
+- `cd ../chassis && ./chassis model.cache.list --host host:gpu-fixture --json | jq '.mode'`: returned `"0750"`.
+- `cd ../chassis && mix monorepo.compile --warnings-as-errors`: passed, selected 55 skipped 0 total 55.
 - Required Chassis impact command:
   `mix blitz.workspace.impact test --projects chassis_model_cache`
   failed before execution with Blitz option parsing:

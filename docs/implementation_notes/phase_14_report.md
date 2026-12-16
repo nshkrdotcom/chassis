@@ -114,7 +114,7 @@ command module gated for a later phase.
 
 ## 8. Sibling Repo Bridge Work
 
-* Repo path: `/home/home/p/g/n/AITrace`
+* Repo path: `../AITrace`
 * Files changed: none.
 * Tests run in sibling repo: none.
 * Commit hash or not-committed reason: not committed; Phase 14 uses the
@@ -123,5 +123,5 @@ command module gated for a later phase.
 
 ## 9. Commits And Push Status
 
-* `~/p/g/n/chassis`: source commit `f6e2ea7`, pushed to `origin/main`.
+* `../chassis`: source commit `f6e2ea7`, pushed to `origin/main`.
 * Report commit follows this report file.

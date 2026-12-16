@@ -4,10 +4,10 @@
 
 * Permitted Chassis package: `governance/chassis_appkit_surface`.
 * Permitted sibling repo bridge work:
-  * `/home/home/p/g/n/app_kit/bridges/chassis_bridge`
+  * `../app_kit/bridges/chassis_bridge`
   * AppKit root dependency/facade needed for the required root
     `AppKit.SpatialGateway.get_active_profile/0` command.
-  * `/home/home/p/g/n/app_kit/README.md`.
+  * `../app_kit/README.md`.
 
 ## 2. Test-First Evidence
 
@@ -101,7 +101,7 @@ governance/chassis_appkit_surface: 4 tests, 0 failures
 
 ## 8. Sibling Repo Bridge Work
 
-* Repo path: `/home/home/p/g/n/app_kit`
+* Repo path: `../app_kit`
 * Files changed:
   * `bridges/chassis_bridge/lib/app_kit/spatial_gateway.ex`
   * `bridges/chassis_bridge/lib/app_kit/spatial_gateway/application.ex`
@@ -142,6 +142,6 @@ core/work_surface.
 
 ## 9. Commits And Push Status
 
-* `/home/home/p/g/n/chassis`: source commit `9933dcc`, pushed to `origin/main`.
-* `/home/home/p/g/n/app_kit`: sibling commit `f1a3815`, pushed to `origin/main`.
+* `../chassis`: source commit `9933dcc`, pushed to `origin/main`.
+* `../app_kit`: sibling commit `f1a3815`, pushed to `origin/main`.
 * Report commit follows this report file.

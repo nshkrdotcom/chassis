@@ -10,7 +10,7 @@ Date: 2026-06-03
 ## Done-Condition Commands
 
 The formal done-condition commands from the implementation checklist were run
-from `/home/home/p/g/n/chassis`.
+from `../chassis`.
 
 ### `mix chassis.stack.deploy`
 

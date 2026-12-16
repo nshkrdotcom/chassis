@@ -59,10 +59,10 @@ Date: 2026-06-03
 - `cd model/chassis_hardware_guard && mix test`: 8 tests, 0 failures.
 - `cd manager/chassis_cli && mix compile --warnings-as-errors`: passed.
 - `cd manager/chassis_cli && mix test test/static_response_path_regression_test.exs`: 15 tests, 0 failures.
-- `cd /home/home/p/g/n/chassis && mix compile --warnings-as-errors`: passed.
-- `cd /home/home/p/g/n/chassis && mix escript.build`: passed and regenerated `./chassis`.
-- `cd /home/home/p/g/n/chassis && ./chassis hardware.validate --host host:cpu-fixture --runtime runtime:crucible_bumblebee:cuda-small --json | jq '.admission_outcome'`: returned `"reject"`.
-- `cd /home/home/p/g/n/chassis && mix monorepo.compile --warnings-as-errors`: passed, selected 55 skipped 0 total 55.
+- `cd ../chassis && mix compile --warnings-as-errors`: passed.
+- `cd ../chassis && mix escript.build`: passed and regenerated `./chassis`.
+- `cd ../chassis && ./chassis hardware.validate --host host:cpu-fixture --runtime runtime:crucible_bumblebee:cuda-small --json | jq '.admission_outcome'`: returned `"reject"`.
+- `cd ../chassis && mix monorepo.compile --warnings-as-errors`: passed, selected 55 skipped 0 total 55.
 - Required Chassis impact command:
   `mix blitz.workspace.impact test --projects chassis_hardware_guard,chassis_cli`
   failed before execution with Blitz option parsing:
