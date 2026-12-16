@@ -3,7 +3,7 @@
 ## 1. Scope
 
 * Permitted packages (per
-  [`0537`](../../../../..../brainstorms/nshkrdotcom/docs/20260529/chassis_impl/0537_chassis_full_ecosystem_package_map.md) §3 / 0541 §3):
+  [`0537`](../../../brainstorms/nshkrdotcom/docs/20260529/chassis_impl/0537_chassis_full_ecosystem_package_map.md) §3 / 0541 §3):
   workspace recovery; specifically `manager/chassis_cli`, the workspace root
   app (`./`), and the build-support and docs trees. No new leaf packages
   activated.
@@ -35,9 +35,9 @@
 ## 3. Checklist Items Completed
 
 Phase 0 items in
-[`0503_implementation_checklist.md`](../../../../..../brainstorms/nshkrdotcom/docs/20260529/chassis_impl/0503_implementation_checklist.md)
+[`0503_implementation_checklist.md`](../../../brainstorms/nshkrdotcom/docs/20260529/chassis_impl/0503_implementation_checklist.md)
 (line-by-line, progressive edits, per
-[`0499`](../../../../..../brainstorms/nshkrdotcom/docs/20260529/chassis_impl/0499_execution_integrity_contract.md) §6):
+[`0499`](../../../brainstorms/nshkrdotcom/docs/20260529/chassis_impl/0499_execution_integrity_contract.md) §6):
 
 - [x] Start-of-Phase Spine Audit (read 0499, 0541, 0540, 0537, 0503, 0500, 0502 — confirmed canonical 54-package set)
 - [x] Progressive Checking (this report records each item as it was implemented; no bulk sweep)
@@ -115,7 +115,7 @@ proof/chassis_fixtures/lib/chassis/fixtures.ex:9 -> allowed_production_use (name
 All `suspicious_requires_review` items are tracked in
 `recovery_baseline.md` §9 "Pending Review" and will be hardened in their
 activating phase, per the No Voluntary Stopping rule in
-[`0499`](../../../../..../brainstorms/nshkrdotcom/docs/20260529/chassis_impl/0499_execution_integrity_contract.md) §1.4.
+[`0499`](../../../brainstorms/nshkrdotcom/docs/20260529/chassis_impl/0499_execution_integrity_contract.md) §1.4.
 
 ## 6. Cross-Phase Invariants (per 0541 §6)
 
