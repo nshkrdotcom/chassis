@@ -35,7 +35,7 @@ without touching runtime state.
 
 ```bash
 mix chassis.model.fixture --scenario hf_weight_materialization --json
-cd /home/home/p/g/n/stack_lab
+cd ../stack_lab
 mix stack_lab.run --tag chassis_model_asset | grep PASS
 ```
 

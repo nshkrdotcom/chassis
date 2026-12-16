@@ -26,7 +26,7 @@ The proof command exercises the Chassis evolution conformance harness. StackLab
 also exposes the external catalog:
 
 ```bash
-cd /home/home/p/g/n/stack_lab
+cd ../stack_lab
 mix stack_lab.run --tag chassis_evolution | grep PASS
 ```
 

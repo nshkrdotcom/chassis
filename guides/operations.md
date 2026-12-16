@@ -20,7 +20,7 @@ dependencies inside a docs phase.
 ## StackLab Checks
 
 ```bash
-cd /home/home/p/g/n/stack_lab
+cd ../stack_lab
 mix stack_lab.run --tag chassis_evolution | grep PASS
 mix stack_lab.run --tag chassis_model_asset | grep PASS
 ```
